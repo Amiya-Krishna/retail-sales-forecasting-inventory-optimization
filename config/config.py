@@ -1,0 +1,1 @@
+DATA_PATH = "data/raw_sales.csv"
